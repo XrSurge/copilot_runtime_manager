@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copilot-runtime-manager"
+version = "0.1.0"
+description = "Platform-aware repair and runtime management helpers for GitHub Copilot CLI."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+  { name = "xrsurge" }
+]
+
+[project.urls]
+Homepage = "https://github.com/xrsurge/copilot_runtime_manager"
+Repository = "https://github.com/xrsurge/copilot_runtime_manager"
+Issues = "https://github.com/xrsurge/copilot_runtime_manager/issues"
+
+[project.scripts]
+copilot-runtime-manager = "copilot_runtime_manager.cli:main"
+
+[tool.setuptools]
+packages = ["copilot_runtime_manager"]
